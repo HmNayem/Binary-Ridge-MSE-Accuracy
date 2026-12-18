@@ -2,7 +2,7 @@
 
 **Evaluating Estimator Performance Under Multicollinearity: A Trade-Off Between MSE and Accuracy in Logistic, Lasso, Elastic Net, and Ridge Regression with Varying Penalty Parameters**
 
-HM Nayem, Sajeda Aziz, B. M. Golam Kibria (2025). *Stats*, 8(2), 45.
+HM Nayem, Sinha Aziz, B. M. Golam Kibria (2025). *Stats*, 8(2), 45.
 
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fstats8020045-blue)](https://doi.org/10.3390/stats8020045)
 ![R](https://img.shields.io/badge/language-R-276DC3)
